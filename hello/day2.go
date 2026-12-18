@@ -37,7 +37,8 @@ fmt.Println(): Prints the specified message to standard output and appends a new
 
 // Identifiers in Go Language
 
-Identifiers are names given to program elements such as variables, functions, constants, packages and types. They allow developers to reference different elements within a Go program.
+Identifiers are names given to program elements such as variables, functions, constants, packages and types.
+They allow developers to reference different elements within a Go program.
 
 -> Identifiers follow specific naming rules and are case-sensitive.
 -> The scope of an identifier determines where it can be referenced within a program.
@@ -68,7 +69,8 @@ A valid Go identifier must follow these rules:
 
 // Blank Identifier
   
-The underscore (_) is known as the blank identifier. It acts as a placeholder for values that are not needed, without creating a variable to store them.
+The underscore (_) is known as the blank identifier. It acts as a placeholder for values that are not needed,
+without creating a variable to store them.
 
 
 package main
@@ -88,7 +90,8 @@ Explanation: The value 10 is discarded using _, while 20 is stored in b.
   
 Go uses identifier naming and declaration rules to control accessibility across packages.
 
--> Exported identifiers begin with a Unicode uppercase letter and are declared at package level or are field or method names. They can be accessed from other packages where applicable.
+-> Exported identifiers begin with a Unicode uppercase letter and are declared at package level or are field or method names. 
+They can be accessed from other packages where applicable.
   
 -> Unexported identifiers do not satisfy the export conditions and cannot be accessed directly from other packages.
 
