@@ -8,7 +8,7 @@ They are used to declare program elements and control program execution.
 
 List of Go Keywords
 
-The following are all 25 reserved keywords in Go:
+The following are all 25 reserved keywords in Go: 
 
 break
 case
