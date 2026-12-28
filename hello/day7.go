@@ -49,7 +49,8 @@ if condition1 {
 4. if-else-if Ladder
 
 The if-else-if ladder checks multiple conditions sequentially. 
-The block associated with the first true condition is executed, and the remaining conditions are skipped. If no condition is true, the final else block executes, if present.
+The block associated with the first true condition is executed, and the remaining conditions are skipped.
+If no condition is true, the final else block executes, if present.
 
 Syntax:
 
