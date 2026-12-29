@@ -6,7 +6,7 @@ GO TUTORIAL.
 -> Go can be used to create high-performance applications.
 -> Go is a fast, statically typed ( programming language checks and fixes variable data types before the code runs—usually at compile time), compiled language known for its simplicity and efficiency.
 -> Go was developed at Google by Robert Griesemer, Rob Pike, and Ken Thompson in 2007
--> Go's syntax is similar to C++
+-> Go syntax is similar to C++
 
 ## What is Go Used For?
 
