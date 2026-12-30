@@ -112,7 +112,7 @@ func main() {
 }
 
 
-Note: It is not possible to declare a variable using ":=" without assigning a value to it.
+// Note: It is not possible to declare a variable using ":=" without assigning a value to it.
 
 // Difference Between var and :=
 
