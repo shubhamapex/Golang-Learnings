@@ -1,6 +1,4 @@
 
-
-
 // Constant in GO
 
 -> Agar variable ki value fixed ho or use change na kiya jaye.
